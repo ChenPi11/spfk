@@ -1,0 +1,11 @@
+MTH:
+ADD (value to); *to += value * 执行度
+SUB (value from); *from -= value * 执行度
+
+CND:
+JMP (ptr <跳跃度>); if (<跳跃度>) { goto ptr; 执行度 = <跳跃度> } else { continue; 执行度 = 1 - <跳跃度> }
+HLT (<执行度>); if (!<执行度>) { halt; } else { continue; 执行度 = <执行度> }
+
+IOP: (TODO)
+INT id args...
+GNT id args_ptr

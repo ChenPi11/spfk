@@ -1,0 +1,6 @@
+.cache/
+.vscode
+*.o
+a.out
+*.exe
+compile_commands.json
